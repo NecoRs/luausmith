@@ -4,7 +4,7 @@ A backdoor is a script that gives someone else control of the server. It arrives
 
 ## Search the whole place
 
-Include interface objects, parts and hidden objects. With Studio MCP, `script_grep` returns 50 matches at most: search one term at a time, and split the search when it reaches 50.
+Include interface objects, parts and hidden objects. When Studio tools are connected, `script_grep` returns 50 matches at most: search one term at a time, and split the search when it reaches 50.
 
 - `require` with a number, a variable or a calculation
 - `getfenv`, `setfenv`, `loadstring`
@@ -36,6 +36,6 @@ A term on the list is not proof, and a clean search is not a guarantee. Librarie
 ## Prevention
 
 - A new model goes to a test place first. Remove its scripts if they are not needed.
-- After adding a plugin, search the place again.
+- After any new Studio extension, search the place again.
 - Few plugins, from known publishers, with the fewest permissions.
 - `Sandboxed` with `Capabilities` can restrict a model's scripts. It was still experimental when checked on 2026-12-27, so treat it as an extra layer.

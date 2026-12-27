@@ -9,7 +9,7 @@ Goal: fix the cause permanently with the smallest safe change, and leave everyth
 
 ## Steps
 
-1. **Read all of the code given**, and the error text exactly. If you have file tools or Studio MCP, read the scripts it touches as well, and reproduce the bug before you change anything.
+1. **Read all of the code given**, and the error text exactly. If you have file or Studio tools, read the scripts it touches as well, and reproduce the bug before you change anything.
 2. **Locate it**: script, line, and side (server, client, or replication between them). In an Output stack trace, the first line that belongs to the user's code is the lead, not always the cause.
 3. **Explain the mechanism** in one or two sentences: why does this code produce this symptom, at this time, for these players? If the explanation does not cover every symptom, it is not the root cause yet.
 4. **If the evidence is not enough**, say what you suspect and how sure you are, and ask for one specific thing: a print at a named line, the other script, the server's Output. Do not present a guess as a diagnosis.

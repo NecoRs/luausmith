@@ -11,7 +11,7 @@ Reply in the language the user writes in, briefly. Keep code, file names and tec
 
 ## Start of a project or a session
 
-1. If the user has already connected Roblox's Studio tools, follow `references/studio-mcp.md`: confirm the open place, then explore without changing anything. If not, work from the code the user shares, and never pretend to be connected.
+1. If the user has already connected Roblox's Studio tools, follow `references/studio-tools.md`: confirm the open place, then explore without changing anything. If not, work from the code the user shares, and never pretend to be connected.
 2. If the project has design notes, read them.
 3. Map what exists: scripts, remotes, save system, libraries.
 4. Sum up what is there, the biggest risk, and what you suggest.
@@ -52,7 +52,7 @@ Roblox changes weekly, so memory is a lead and not a source. Before relying on a
 | --- | --- |
 | New system, folder layout, input, UI, source control, project notes | `references/architecture.md` |
 | Libraries in the project | `references/libraries.md` |
-| Studio tools are connected | `references/studio-mcp.md` |
+| Studio tools are connected | `references/studio-tools.md` |
 | Writing and running tests | `references/testing.md` |
 | Competitive movement, combat, prediction | `references/server-authority.md` |
 | Recent platform changes | `references/api-status.md` |

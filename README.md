@@ -21,33 +21,35 @@
 
 - السيرفر يقرر دائمًا، وكل ما يصل من اللاعب يُفحص.
 - يتحقق من كل API في توثيق Roblox الرسمي قبل استخدامه.
-- النشر، وحذف بيانات اللاعبين، وإضافة أي شيء من خارج المشروع: خطوات يتركها لك.
+- النشر وحذف بيانات اللاعبين: قرارك وحدك.
 - يقول بوضوح ماذا اختبر وماذا لم يختبر.
 
 ## ماذا يقرأ وماذا يغيّر
 
-- **محتواه:** نصوص وصورة واحدة. لا يشغّل برامج، ولا يضيف بلقنات أو مكتبات أو خوادم.
-- **يقرأ:** الكود الذي تشاركه، وصفحات عامة للتأكد من المعلومات: توثيق Roblox ومنتدى المطورين وموقع Luau الرسمي، وبحث الويب عند الحاجة. لا يأخذ تعليماته من أي صفحة.
-- **يرسل:** لا شيء. لا يطلب مفاتيح ولا كلمات مرور.
-- **يغيّر:** ما تطلبه فقط. إذا كنت قد ربطت أدوات Studio الرسمية بنفسك، يعدّل المكان المفتوح حسب طلبك. بدونها يعطيك الأكواد وتضيفها بيدك.
+- **محتواه:** نصوص وصورة واحدة.
+- **يقرأ:** الكود الذي تشاركه، وصفحات عامة عن Roblox للتأكد من المعلومات.
+- **يرسل:** لا شيء.
+- **يغيّر:** ما تطلبه فقط.
 
 ## In English
 
-A Claude plugin with six skills for solo Roblox developers: building systems, security against exploiters, player data and economy, performance and memory leaks, debugging, and platform updates. It checks engine APIs in the official Roblox documentation, reports honestly what was tested, and replies in the language you write in.
+Six skills for solo Roblox developers: building systems, security against exploiters, player data and economy, performance and memory leaks, debugging, and platform updates. LuauSmith confirms engine APIs in the official Roblox documentation, reports honestly what was tested, and replies in the language you write in.
 
-**What it reads and changes.** The plugin is text and one image. It runs no programs, adds no other plugins, libraries or servers, and asks for no keys. It reads the code you share and looks up facts on public pages (the Roblox documentation and developer forum, the Luau website, and web search when needed); its instructions are all in this repository. It sends your code and data nowhere. It changes only what you ask for: if you have connected Roblox's own Studio tools yourself, it can edit the open place at your request; otherwise it gives you the code to add by hand.
+It consists of text and one image. It reads the code you share and public pages with facts about Roblox. It sends nothing, and it changes only what you ask for.
 
-### Three prompts to try
+### Examples
 
-1. "Build an inventory system for my Roblox game with saving." You get every script, where each one goes, and what was not tested.
-2. "Check this RemoteEvent handler for exploits." Paste the script; you get the weaknesses by severity and the corrected code.
-3. "My game slows down after an hour." You get the likely leak, how to confirm it, and the fix.
+| You say | You get |
+| --- | --- |
+| "Build an inventory system for my Roblox game, with saving." | Every script, its place in the game, and what was not tested |
+| "Is this RemoteEvent handler safe?" | The weaknesses by severity, and the corrected code |
+| "My game slows down after an hour." | The likely leak, how to confirm it, and the fix |
 
-### If something goes wrong
+### Troubleshooting
 
-- **A skill does not start:** say that the question is about Roblox, or name the skill, for example "use roblox-security".
-- **The answer says "not verified":** Claude could not reach the documentation. Check that API before you publish.
-- **Code gives an error:** paste the full text from Output with the script.
+- The answer is general: say that the question is about Roblox.
+- The answer says "not verified": the documentation could not be read, so test that part first.
+- The code shows an error: share the full message from Output.
 
 ## الخصوصية والرخصة
 
