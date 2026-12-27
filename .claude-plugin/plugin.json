@@ -1,0 +1,23 @@
+{
+  "name": "luausmith",
+  "displayName": "LuauSmith",
+  "version": "1.0.0",
+  "description": "A development partner for solo Roblox creators: builds complete Luau systems, protects them from exploiters, saves player data safely, finds memory leaks and works in Roblox Studio. It checks engine APIs in the official docs and replies in your language.",
+  "author": {
+    "name": "LuauSmith"
+  },
+  "keywords": [
+    "roblox",
+    "luau",
+    "roblox-studio",
+    "game-development",
+    "game-security"
+  ],
+  "homepage": "https://github.com/NecoRs/luausmith",
+  "repository": "https://github.com/NecoRs/luausmith",
+  "license": "MIT",
+  "documentationUrl": "https://github.com/NecoRs/luausmith#readme",
+  "supportUrl": "https://github.com/NecoRs/luausmith/issues",
+  "privacyPolicyUrl": "https://github.com/NecoRs/luausmith/blob/main/PRIVACY.md",
+  "icon": "./.claude-plugin/icon.png"
+}
