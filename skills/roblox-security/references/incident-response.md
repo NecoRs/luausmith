@@ -15,9 +15,9 @@ Respond in steps: log, cancel the effect, suspend trading, kick, then `Players:B
 3. Find the cause, fix it, and test the fix with the exact attack.
 4. List the affected players from the logs, and propose a recovery plan to the user.
 5. Older data store versions expire 30 days after a new write replaces them, so do not wait. Try the recovery on one account first, with the user's yes.
-6. Write the cause and the fix in `PROJECT_CONTEXT`.
+6. Offer the user a short note of the cause and the fix for the project.
 
-Server crashes that go on although remotes are limited: capture a server MicroProfiler dump during the attack, note who joined just before it, and send Roblox a private report. Do not publish the method.
+Server crashes that go on although remotes are limited: capture a server MicroProfiler dump during the attack, note who joined just before it, and help the user write a private report to Roblox. The user sends it. The method should not be made public.
 
 ## The developer's own account
 

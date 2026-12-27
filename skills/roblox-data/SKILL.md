@@ -17,7 +17,7 @@ Lost data and duplicated items end games, so correctness comes before speed here
 
 ## Rules that never bend
 
-1. One server module owns player data. No other system touches the store.
+1. One server module owns player data. No other system touches the store. Use the save library that the project already has; if it has none, write this module on `DataStoreService`, and do not add a library.
 2. A failed load is not a new player. Kick with a clear message; never hand out default data that could later be saved.
 3. One server at a time holds a player's data (session lock).
 4. Check and take the money with no yield between them, and allow one operation per player at a time.

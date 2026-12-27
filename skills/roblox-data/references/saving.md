@@ -1,12 +1,12 @@
 # Saving
 
-Sources: `https://create.roblox.com/docs/cloud-services/data-stores` and the ProfileStore documentation. Checked 2026-12-27.
+Sources: the *Data stores* pages of the Creator Hub and the ProfileStore documentation. Checked 2026-12-27.
 
 ## Choice
 
-ProfileStore (publisher and version in the `roblox-partner` skill's library list) for player data in most games. Roblox's own sample at `/docs/cloud-services/data-stores/player-data-purchasing` is a reference to read, not a finished module. DataStore2 is legacy. Roblox announced built-in session locking for early 2027, so keep the data layer behind one module.
+If the project has ProfileStore, use it. If it has none, write the save module yourself on `DataStoreService`, following "Without a library" below. DataStore2 is legacy. Roblox announced built-in session locking for early 2027, so keep the data layer behind one module.
 
-## ProfileStore
+## When the project has ProfileStore
 
 Server only. Read the module in the project before writing against it.
 

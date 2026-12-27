@@ -1,6 +1,6 @@
 # Currency and purchases
 
-Source: `https://create.roblox.com/docs/reference/engine/classes/MarketplaceService`. Checked 2026-12-27.
+Source: the `MarketplaceService` page of the engine reference. Checked 2026-12-27.
 
 ## Soft currency
 

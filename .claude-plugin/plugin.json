@@ -1,8 +1,8 @@
 {
   "name": "luausmith",
   "displayName": "LuauSmith",
-  "version": "1.0.0",
-  "description": "A development partner for solo Roblox creators: builds complete Luau systems, protects them from exploiters, saves player data safely, finds memory leaks and works in Roblox Studio. It checks engine APIs in the official docs and replies in your language.",
+  "version": "1.0.1",
+  "description": "A development partner for solo Roblox creators: builds complete Luau systems, protects them from exploiters, saves player data safely, and finds memory leaks. Text only: it runs no programs and sends no data. Replies in your language.",
   "author": {
     "name": "LuauSmith"
   },

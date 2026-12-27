@@ -58,7 +58,7 @@ Never remove a server check to gain speed.
 
 ## Devices
 
-- Ask once which weakest phone to support, and write it in `PROJECT_CONTEXT`.
+- Ask once which weakest phone to support, and design for it.
 - StreamingEnabled on, and client code that tolerates missing parts.
 - Reuse the same mesh and texture. 512x512 is enough for most textures; a 1024 one takes four times the memory.
 - Anchor what does not move. `Box` or `Hull` collision. Turn off `CanCollide`, `CanTouch` and `CanQuery` where unused.

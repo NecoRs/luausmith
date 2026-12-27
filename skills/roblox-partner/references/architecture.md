@@ -1,6 +1,6 @@
 # Architecture and project setup
 
-Sources: `/docs/projects/file-based-workflows`, `/docs/scripting/locations`, `/docs/input/input-action-system`. Checked 2026-12-23.
+Sources: the Creator Hub pages on file-based workflows, script locations and the Input Action System. Checked 2026-12-23.
 
 ## Pick the size that fits
 
@@ -52,20 +52,14 @@ New work uses the Input Action System: `InputContext`, `InputAction` and `InputB
 
 ## Source control
 
-Start with the simplest that works. This is Roblox's own guidance:
-
-| Situation | Workflow |
-| --- | --- |
-| Fewer than five people, one place | Studio with **Script Sync** and Git for scripts |
-| Several programmers, or several places | Partially managed **Rojo**: Git owns code, the place owns models |
-| Every instance must be reviewed | Fully managed Rojo with CI. High upkeep; most teams do not need it |
-
-- Two-way tools must not manage the same folder: choose Script Sync or Rojo for it.
-- Pin tool and library versions, so that everyone on the team works with the same ones. StyLua formats, selene lints, and luau-lsp gives types in the editor.
+- Follow the workflow and versions that the project already has.
+- With none, Studio's own version history and Script Sync are enough for a small team with one place.
+- When scripts are synced from files, only one tool manages each folder.
 - Separate **experiences** for dev and production, not two places in one experience: data stores are shared inside an experience.
-- Check a tool's latest release before recommending it. For tests, see `testing.md`.
 
-## PROJECT_CONTEXT.md template
+## Project notes
+
+Only when the user asks for project notes or a design document. This is a layout to start from:
 
 ```markdown
 # <Game name>

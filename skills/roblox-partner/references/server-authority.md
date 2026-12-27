@@ -1,6 +1,6 @@
 # Server Authority
 
-Sources: `/docs/projects/server-authority`, `/docs/projects/server-authority/techniques`, announcements on DevForum: 4727993 (2026-07-09) and 5035614 (2026-12-16). Checked 2026-12-23.
+Sources: the *Server authority* pages of the Creator Hub, announcements on DevForum: 4727993 (2026-07-09) and 5035614 (2026-12-16). Checked 2026-12-23.
 
 Status: **fully released** on 2026-07-09. The security page on network ownership still calls it beta; the announcement is newer. Developers in that thread reported gaps, so prototype before committing a live game.
 

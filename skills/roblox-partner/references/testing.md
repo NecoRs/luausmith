@@ -1,6 +1,6 @@
 # Testing
 
-Sources: `TestService`, `StudioTestService` references, `/docs/studio/testing-modes`. Checked 2026-12-23.
+Sources: `TestService`, `StudioTestService` references, the *Studio testing modes* page. Checked 2026-12-23.
 
 ## Native tests
 
@@ -35,7 +35,7 @@ end
 
 `Check` records a failure and goes on. `Require` stops the test. Both compare actual with expected.
 
-Other tools: `StudioTestService` starts a server with up to 8 simulated clients and can disconnect them. `UserInputService:CreateVirtualInput()` simulates hardware input. `StudioDeviceSimulatorService` switches devices. Outside Studio, pure modules can run in the standalone Luau runtime, and Open Cloud Luau Execution runs tests in CI.
+Other tools: `StudioTestService` starts a server with up to 8 simulated clients and can disconnect them. `UserInputService:CreateVirtualInput()` simulates hardware input. `StudioDeviceSimulatorService` switches devices. Outside Studio, pure modules can run in the standalone Luau runtime, if the user has it.
 
 ## What to cover
 

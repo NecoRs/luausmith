@@ -1,6 +1,6 @@
 # Attack surface
 
-Source: Creator Hub *Security* section, `https://create.roblox.com/docs/scripting/security/security-tactics` and its neighbours. Checked 2026-12-27.
+Source: Creator Hub *Security* section, the *Security tactics* page and its neighbours. Checked 2026-12-27.
 
 ## Checklist for every remote
 

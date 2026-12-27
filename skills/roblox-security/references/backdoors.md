@@ -38,5 +38,4 @@ A term on the list is not proof, and a clean search is not a guarantee. Librarie
 - A new model goes to a test place first. Remove its scripts if they are not needed.
 - After adding a plugin, search the place again.
 - Few plugins, from known publishers, with the fewest permissions.
-- Libraries from their official repository at a fixed release.
 - `Sandboxed` with `Capabilities` can restrict a model's scripts. It was still experimental when checked on 2026-12-27, so treat it as an extra layer.
